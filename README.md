@@ -7,7 +7,6 @@
 [Watch the Project Demonstration](https://drive.google.com/file/d/1r8ZoghAw3FqhInC-9irjVQV_9UAus7WY/view?usp=sharing)
 
 ## Project Description
-<img width="1916" height="940" alt="Screenshot 2026-12-12 153118" src="https://github.com/user-attachments/assets/5cc51a8c-2dbb-4a7d-80ab-68f671983bf0" />
 
 The **Cybersecurity Testing Lab** is an interactive, spy-themed Python application that teaches how secret messages are encrypted, and how they can be broken. Users "log in" as a secret agent, then explore three modules:
 
