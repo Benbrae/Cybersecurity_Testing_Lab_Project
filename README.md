@@ -42,14 +42,6 @@ The goal is to make cryptography concepts that are usually abstract (key spaces,
 <img width="1886" height="694" alt="Screenshot 2026-12-12 155445" src="https://github.com/user-attachments/assets/7e4a5b9d-d4aa-464f-a0f3-3bd5ef0e5362" />
 
 
-*Figure 5: All 55 automated tests passing.*
-
-<img width="672" height="492" alt="Screenshot 2026-12-12 155537" src="https://github.com/user-attachments/assets/28ab5382-c1d3-494c-bee4-5e2014d63762" />
-<img width="384" height="600" alt="Screenshot 2026-12-12 155619" src="https://github.com/user-attachments/assets/6c69e5e1-f5a2-4bca-b84b-7ad4b7459721" />
-<img width="528" height="738" alt="Screenshot 2026-12-12 155647" src="https://github.com/user-attachments/assets/4047cea6-29e3-4982-8528-080fd698d0bd" />
-<img width="472" height="634" alt="Screenshot 2026-12-12 155712" src="https://github.com/user-attachments/assets/666452a6-415c-4fed-8516-2f84ab7f5a60" />
-
-
 ## Features
 
 ### 🔐 Agent Login
