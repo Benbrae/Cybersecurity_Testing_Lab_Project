@@ -107,22 +107,16 @@ The goal is to make cryptography concepts that are usually abstract (key spaces,
 
 ### Step 1: Clone the repository
 
-```
 git clone YOUR_GITHUB_REPOSITORY_LINK
 cd YOUR_REPOSITORY_FOLDER
-```
 
 ### Step 2: Install dependencies
 
-```
 pip install -r requirements.txt
-```
 
 ### Step 3: Run the application
 
-```
 python app.py
-```
 
 Then open the link shown in the terminal (usually something like `http://127.0.0.1:7860`) in your web browser.
 
