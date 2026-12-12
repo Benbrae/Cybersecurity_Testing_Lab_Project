@@ -146,7 +146,7 @@ While my friends were testing the login screen, they tried with `<b>hacker</b>` 
 
 **My Own Testing Approach:**
 
-I wrote **55 automated tests** using `assert`, covering normal cases, **boundary cases** (a 30-character name is accepted but 31 is denied), **edge cases** (empty messages, emojis, more rails than letters), negative tests (wrong inputs should be rejected), and tests for each bug I fixed, so they can never come back.
+I wrote **55 automated tests** covering normal cases, **boundary cases** (a 30-character name is accepted but 31 is denied), **edge cases** (empty messages, emojis, more rails than letters), negative tests (wrong inputs should be rejected), and tests for each bug I fixed, so they can never come back.
 
 ### Example Test Cases
 
