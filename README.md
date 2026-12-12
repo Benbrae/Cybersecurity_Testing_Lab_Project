@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-[Watch the Project Demonstration](https://drive.google.com/file/d/1r8ZoghAw3FqhInC-9irjVQV_9UAus7WY/view?usp=sharing)
+[Watch the Demo](https://drive.google.com/file/d/1r8ZoghAw3FqhInC-9irjVQV_9UAus7WY/view?usp=sharing)
 
 ## Project Description
 
