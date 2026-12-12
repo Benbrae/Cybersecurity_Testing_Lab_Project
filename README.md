@@ -14,7 +14,7 @@ The **Cybersecurity Testing Lab** is an interactive, spy-themed Python applicati
 2. **Codebreaker**: launch a live brute-force attack on an intercepted message. The program tries every possible key, uses letter-frequency analysis and a dictionary check to find the real message, and can tell when a message *isn't* a Caesar cipher at all.
 3. **Agent Missions**: a four-level game where users crack encrypted messages using the tools in the lab, with a score, hints, and a lockout if they guess wrong too many times.
 
-The goal is to make cryptography concepts that are usually abstract (key spaces, brute-force attacks, frequency analysis) visual and hands-on. It is intended for students and anyone curious about how encryption works, with no prior knowledge needed.
+The goal is to make cryptography concepts that are usually abstract, into something more visual and hands-on. It is intended for students and anyone curious about how encryption works, with no prior knowledge needed.
 
 ## Screenshots
 
