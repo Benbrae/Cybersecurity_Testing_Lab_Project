@@ -107,8 +107,7 @@ The goal is to make cryptography concepts that are usually abstract (key spaces,
 
 ### Step 1: Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
-cd YOUR_REPOSITORY_FOLDER
+git clone https://github.com/Benbrae/Cybersecurity_Testing_Lab_Project
 
 ### Step 2: Install dependencies
 
