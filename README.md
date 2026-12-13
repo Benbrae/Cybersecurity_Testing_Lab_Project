@@ -176,7 +176,6 @@ In the future, I would like to extend this application by:
 - **A Password Strength Lab** that checks passwords against leaked-password lists and estimates how long a brute-force attack would take.
 - **More missions**, with random messages each game and a leaderboard that saves scores to a file.
 - **Better short-message cracking** by also scoring common word pairs, not just single words.
-- **Deploying the app** on Hugging Face Spaces so anyone can use it without installing Python.
 
 ## Wins
 
@@ -188,7 +187,7 @@ At the start, building a whole multi-tab application with a login screen seemed 
 
 ## About the Developer
 
-**Sarah**
+**Sarah-Ann Bennett**
 
 First-year Computing student | CISC-121 | Queen's University
 
